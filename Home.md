@@ -13,6 +13,8 @@
 
 [[program|program]] 
 
+
+<!--
 ## 講義資料
 カラー版PDF
 #### 2/23分
@@ -26,7 +28,7 @@
 * [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/unix_text.pdf)
 * [生物情報解析システムの紹介](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/bias4.pdf)
 
-<!-- カラー版PDF
+ カラー版PDF
 
 * [UNIX基本コマンド](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/1_UNIX_2016b.pdf)
 * [R入門](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/2_R.pdf)
