@@ -73,4 +73,4 @@ PDF
 * [[正誤表|Errata]]
 
 ## アンケート
-* [アンケートにご協力ください](https://goo.gl/forms/cqUdVibzjNEJRCz13)
+* [アンケートにご協力ください](https://goo.gl/forms/r7BPdCvv1spFxX2D2)
