@@ -17,7 +17,7 @@
 ## 講義資料
 カラー版PDF
 #### 6/22分
-* [UNIX基本コマンド](https://github.com/nibb-unix/gitc201706-unix/blob/master/documents/1_UNIX.pdf)
+* [UNIX基本コマンド](https://github.com/nibb-unix/gitc201706-unix/blob/master/documents/1_unix.pdf)
 * [エディタとスクリプト](https://github.com/nibb-unix/gitc201706-unix/blob/master/documents/2_editor.pdf)
 
 #### 6/23分
