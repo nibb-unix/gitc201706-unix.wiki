@@ -14,30 +14,17 @@
 [[program|program]] 
 
 
-<!--
 ## 講義資料
 カラー版PDF
-#### 2/23分
-* [UNIX基本コマンド](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/1_UNIX_2017a.pdf)
-* [エディタとスクリプト](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/EmacsEditor.pdf)
-* [R入門](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/R.pdf)
+#### 6/22分
+* [UNIX基本コマンド](https://github.com/nibb-unix/gitc201706-unix/blob/master/documents/1_UNIX.pdf)
+* [エディタとスクリプト](https://github.com/nibb-unix/gitc201706-unix/blob/master/documents/2_editor.pdf)
 
-#### 2/24分
-* [NGS基本データフォーマットとクオリティコントロール](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/format.pdf)
-* [NGS基本ツール](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/NGS.pdf)
-* [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/unix_text.pdf)
-* [生物情報解析システムの紹介](https://github.com/nibb-unix/gitc2017a-unixr/blob/master/documents/bias4.pdf)
-
- カラー版PDF
-
-* [UNIX基本コマンド](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/1_UNIX_2016b.pdf)
-* [R入門](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/2_R.pdf)
-* [NGS基本データフォーマット](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/3_format.pdf)
-* [NGS基本ツール](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/4_NGScommands.pdf)
-* [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/5_text.pdf)
-* [生物情報解析システムの紹介](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/6_bias4.pdf)
-* [演習問題](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/exercise.pdf)
-* [解答・解説](https://github.com/nibb-unix/gitc2016b-unixr/blob/master/documents/answer.pdf) -->
+#### 6/23分
+* [次世代シーケンサ用データ解析コマンド](https://github.com/nibb-unix/gitc201706-unix/blob/master/documents/3_ngs.pdf)
+* [SunGridEngine使用方法](https://github.com/nibb-unix/gitc201706-unix/blob/master/documents/4_sge.pdf)
+* [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc201706-unix/blob/master/documents/5_text.pdf)
+* [シェルスクリプト2](https://github.com/nibb-unix/gitc201706-unix/blob/master/documents/6_script.pdf)
 
 
 ## UNIX 環境の構築に関する資料
