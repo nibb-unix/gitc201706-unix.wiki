@@ -28,3 +28,26 @@ MacOSの場合、$LANGの値は元々 ja_JP.UTF-8 ですが、日本語のmanデ
 
 Control キーを押しながら C キーを押す（実行中のプロセスに割り込みシグナルを送ってプロセスを終了させる）
 
+***
+
+## scp コマンドでリモートサーバ同士でファイルをやり取りする
+
+scp コマンドは、-3 オプションによりリモートサーバ同士でファイルをコピーすることができます。
+
+    scp -3 user01@host1:/tmp/test.txt user02@host2:/tmp
+
+上記コマンドにより、 host1 というサーバにある test.txt を、 host2というサーバの /tmp にコピーします。
+
+この -3 オプションを使用するには、 OpenSSH のバージョンが 5.7 以降であることが必要です。お使いの環境で使用できるかどうかは、man scp として、　-3 オプションがあるかどうかを確認してください。
+
+    例）     -3      Copies between two remote hosts are transferred through the local
+             host.  Without this option the data is copied directly between
+             the two remote hosts.  Note that this option disables the
+             progress meter.
+
+注意）なお、bias4上では OpenSSH のバージョンが条件を満たしていませんので、上記のようなオプションは付与できません。
+
+***
+
+
+
