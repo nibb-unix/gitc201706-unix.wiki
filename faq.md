@@ -1,0 +1,28 @@
+## man コマンドの日本語化
+
+manコマンドで出る内容は、シェルの環境変数 $LANG で示される内容に即したものになります。
+bias4上では、 $LANG は ja_JP.UTF-8 であり、コマンドマニュアルに日本語がある場合、日本語で表示されます。
+
+お使いのローカル環境で man で表示される内容を日本語にしたい場合、まず、 $LANG の値を確認します。
+
+    echo $LANG
+
+として、表示が en_US.UTF-8 の場合、英語での表示が優先されます。この場合、
+
+    export LANG=ja_JP.UTF-8
+
+として、$LANGの値を変更してください。
+
+注意）MacOSの場合
+
+MacOSの場合、$LANGの値は ja_JP.UTF-8 ですが、日本語のmanデータ自体がデフォルトで存在しません。そのため、自力でLinux用の日本語manデータを流用し準備してやる必要があります。それなりに複雑ですので、参考ページを挙げるにとどめます。
+
+[http://linuxserver.jp/linux/manコマンドの出力結果を日本語化する](http://linuxserver.jp/linux/manコマンドの出力結果を日本語化する)
+
+[http://tukaikta.blog135.fc2.com/blog-entry-224.html](http://tukaikta.blog135.fc2.com/blog-entry-224.html)
+
+
+***
+
+
+
