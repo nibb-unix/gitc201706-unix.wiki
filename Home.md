@@ -50,12 +50,20 @@ PDF
 自習による発展学習の参考に。
 
 * [入門UNIXシェルプログラミング] (http://www.sbcr.jp/products/4797321946.html)
- -- 高度なシェルスクリプト作成を目指す方に
-* [次世代シークエンサーＤＲＹ解析教本] (https://gakken-mesh.jp/book/detail/9784780909203.html)
- -- Macを使った解析の基本、Mac購入から設定等の情報も
 
-* [プログラミングPerl Volume 1] (https://www.amazon.co.jp/プログラミングPerl%E3%80%88VOLUME1〉-ラリー-ウォール/dp/4873110963)
-* [プログラミングPerl Volume 2] (https://www.amazon.co.jp/プログラミングPerl-VOLUME2-ウォール-ラリー/dp/4873110971/ref=pd_sim_14_1?_encoding=UTF8&psc=1&refRID=W14NH09EHP55ZQKW856W)
+  高度なシェルスクリプト作成を目指す方に
+
+* [次世代シークエンサーＤＲＹ解析教本] (https://gakken-mesh.jp/book/detail/9784780909203.html)
+
+  Macを使った解析の基本、Mac購入から設定等の情報も
+
+* [初めてのPerl] (https://www.oreilly.co.jp/books/9784873115672/)
+
+　定番のPerl入門書
+
+* [プログラミングPerl Volume 1/2] (https://www.oreilly.co.jp/books/4873110963/)
+
+　開発者自身による定番本
 
 ## よくある質問
 * [[FAQ|faq]]
