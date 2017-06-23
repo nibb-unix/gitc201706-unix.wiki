@@ -54,6 +54,9 @@ PDF
 * [次世代シークエンサーＤＲＹ解析教本] (https://gakken-mesh.jp/book/detail/9784780909203.html)
  - Macを使った解析の基本、Mac購入から設定等の情報も
 
+* [プログラミングPerl Volume 1] (https://www.amazon.co.jp/プログラミングPerl%E3%80%88VOLUME1〉-ラリー-ウォール/dp/4873110963)
+* [プログラミングPerl Volume 2] (https://www.amazon.co.jp/プログラミングPerl-VOLUME2-ウォール-ラリー/dp/4873110971/ref=pd_sim_14_1?_encoding=UTF8&psc=1&refRID=W14NH09EHP55ZQKW856W)
+
 ## よくある質問
 * [[FAQ|faq]]
 
