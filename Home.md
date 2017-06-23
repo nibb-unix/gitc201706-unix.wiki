@@ -59,11 +59,11 @@ PDF
 
 * [初めてのPerl] (https://www.oreilly.co.jp/books/9784873115672/)
 
-　定番のPerl入門書
+  初心者向けの定番のPerl入門書
 
 * [プログラミングPerl Volume 1/2] (https://www.oreilly.co.jp/books/4873110963/)
 
-　開発者自身による定番本
+  Perlの開発者自身が書いた定番本
 
 ## よくある質問
 * [[FAQ|faq]]
