@@ -27,6 +27,9 @@
 * [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc201706-unix/blob/master/documents/5_text.pdf)
 * [シェルスクリプト2](https://github.com/nibb-unix/gitc201706-unix/blob/master/documents/6_script.pdf)
 
+#### 演習問題と解答
+* [演習問題](https://github.com/nibb-unix/gitc201706-unix/blob/master/documents/excersize.pdf)
+* [解答](https://github.com/nibb-unix/gitc201706-unix/blob/master/documents/answer.pdf)
 
 ## UNIX 環境の構築に関する資料
 
